@@ -1,2 +1,2 @@
-<img src="assets/anlghrrv2.svg" width="100%" />
+<img src="assets/cp77_1.svg" width="100%" />
 
